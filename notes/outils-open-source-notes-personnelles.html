@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outils libres et fichiers texte durables pour ses notes personnelles | Julien Moreau</title>
+  <meta name="description" content="Comment compléter un carnet papier par des fichiers Markdown simples, portables et protégés sans dépendre d'un abonnement propriétaire.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Julien Moreau">
+  <link rel="canonical" href="https://jmoreau-notes63.onrender.com/notes/outils-open-source-notes-personnelles.html">
+  <style>
+    :root { --parchemin: #f6f5ef; --panneau: #ffffff; --olive: #2f3e34; --mousse: #5d755c; --encre: #222623; --doux: #576059; --trait: #dadbd0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--parchemin); color: var(--encre); font-family: Tahoma, Geneva, Verdana, sans-serif; font-size: 14.8px; line-height: 1.7; }
+    .entete-carnet { background: var(--panneau); border-bottom: 3px solid var(--olive); padding: 1.45rem 1.25rem; }
+    .entete-interne { max-width: 960px; margin: 0 auto; }
+    .barre-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+    .surtitre-carnet { font-size: 0.77rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--mousse); }
+    .lien-accueil { font-size: 0.85rem; color: var(--olive); text-decoration: none; font-weight: 700; }
+    h1, h2, h3 { font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; color: var(--olive); }
+    .entete-interne h1 { margin: 0.45rem 0 0.4rem; font-size: 1.84rem; line-height: 1.24; }
+    .chapeau-ligne { margin: 0; font-size: 0.9rem; color: var(--doux); }
+    .grille-carnet { max-width: 960px; margin: 1.75rem auto 2.5rem; padding: 0 1.25rem; display: grid; grid-template-columns: minmax(0, 1fr) 248px; gap: 1.4rem; align-items: start; }
+    @media (max-width: 780px) { .grille-carnet { grid-template-columns: 1fr; } }
+    article.feuille-notes { background: var(--panneau); border: 1px solid var(--trait); padding: 1.8rem 1.95rem; }
+    @media (max-width: 600px) { article.feuille-notes { padding: 1.3rem 1.05rem; } }
+    article.feuille-notes h2 { margin: 1.7rem 0 0.65rem; font-size: 1.26rem; }
+    article.feuille-notes h2:first-child { margin-top: 0; }
+    table.table-revue { width: 100%; border-collapse: collapse; margin: 1rem 0 1.35rem; font-size: 0.87rem; }
+    table.table-revue th, table.table-revue td { border: 1px solid var(--trait); padding: 0.55rem 0.65rem; text-align: left; }
+    table.table-revue th { background: #eef1ea; color: var(--olive); }
+    aside.rail-notes { background: var(--panneau); border: 1px solid var(--trait); border-top: 4px solid var(--mousse); padding: 1.2rem; font-size: 0.87rem; color: var(--doux); }
+    aside.rail-notes h2 { margin: 0 0 0.55rem; font-size: 1.04rem; }
+    aside.rail-notes ul { padding-left: 1.05rem; margin: 0 0 1rem; }
+    aside.rail-notes li { margin-bottom: 0.42rem; }
+    footer.pied-carnet { max-width: 960px; margin: 0 auto 2.4rem; padding: 0 1.25rem; font-size: 0.82rem; color: var(--doux); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; }
+    a { color: var(--mousse); font-weight: 700; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Outils libres et fichiers texte durables pour ses notes personnelles",
+    "description": "Comment compléter un carnet papier par des fichiers Markdown simples, portables et protégés sans dépendre d'un abonnement propriétaire.",
+    "inLanguage": "fr-FR",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "author": {
+      "@type": "Person",
+      "name": "Julien Moreau",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Nantes, France"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="entete-carnet">
+    <div class="entete-interne">
+      <div class="barre-top">
+        <span class="surtitre-carnet">Organisation personnelle et culture numérique #02 | Nantes | 2026-12-12</span>
+        <a class="lien-accueil" href="/">Retour à l'accueil</a>
+      </div>
+      <h1>Outils libres et fichiers texte durables pour ses notes personnelles</h1>
+      <p class="chapeau-ligne">Par Julien Moreau : garder la maîtrise de ses fiches de lecture et archives domestiques sur le long terme.</p>
+    </div>
+  </header>
+  <div class="grille-carnet">
+    <main>
+      <article class="feuille-notes">
+        <h2>1. Pourquoi privilégier les formats ouverts en texte brut</h2>
+        <p>Un carnet papier reste irremplaçable pour réfléchir sans distraction, mais certaines informations gagnent à être retrouvées instantanément par recherche : références de livres lus, recettes familiales, relevés d'entretien du logement ou comptes rendus administratifs. Le piège consiste à enfermer ces notes dans une application propriétaire qui ferme ou modifie ses tarifs au bout de trois ans.</p>
+        <p>Enregistrer ses fiches dans de simples fichiers texte encodés en UTF-8 au format Markdown (<code>.md</code>) garantit une lisibilité quasi permanente sur n'importe quel ordinateur, quel que soit l'éditeur libre utilisé aujourd'hui ou dans dix ans.</p>
+        <h2>2. Structurer un dossier local sobre et facile à sauvegarder</h2>
+        <table class="table-revue">
+          <thead>
+            <tr>
+              <th>Sous-dossier</th>
+              <th>Usage concret</th>
+              <th>Convention de nommage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01-Lectures</td>
+              <td>Fiches courtes de livres et citations relevées</td>
+              <td>auteur-titre-court.md</td>
+            </tr>
+            <tr>
+              <td>02-Logement</td>
+              <td>Relevés de compteurs, dimensions de pièces, garanties</td>
+              <td>logement-entretien-annee.md</td>
+            </tr>
+            <tr>
+              <td>03-Notes-Mois</td>
+              <td>Synthèses mensuelles recopiées depuis le carnet papier</td>
+              <td>2026-12-bilan.md</td>
+            </tr>
+          </tbody>
+        </table>
+        <h2>3. Protéger ses archives sans complexité technique</h2>
+        <p>Stocker ses notes localement réduit fortement la dispersion de ses données personnelles en ligne, une sobriété encouragée par les bonnes pratiques grand public de la <a href="https://www.cnil.fr/" rel="noopener noreferrer">CNIL</a>. Pour éviter toute perte matérielle, il suffit d'intégrer ce dossier léger à sa copie mensuelle sur disque dur externe débranché, suivant les recommandations de <a href="https://www.cybermalveillance.gouv.fr/" rel="noopener noreferrer">Cybermalveillance.gouv.fr</a>.</p>
+        <p>En limitant son système à un seul dossier synchronisé et à un carnet papier de poche, on passe moins de temps à paramétrer des logiciels et davantage de temps à lire ou à agir concrètement. Un rendez-vous rapide de dix minutes le dernier dimanche de chaque mois suffit pour recopier les deux ou trois repères utiles de son carnet vers ses fichiers texte durables, vérifier la lisibilité des sauvegardes et archiver les notes de l'année écoulée sans encombrement.</p>
+      </article>
+    </main>
+    <aside class="rail-notes">
+      <h2>Repères de pérennité</h2>
+      <ul>
+        <li>Fichiers texte ouverts lisibles sans logiciel payant.</li>
+        <li>Aucun compte en ligne obligatoire pour consulter ses notes.</li>
+        <li>Copie mensuelle sur disque externe déconnecté.</li>
+      </ul>
+      <h2>À propos</h2>
+      <p><strong>Julien Moreau</strong> publie à Nantes des notes pratiques d'organisation sobre. Retrouvez la méthode du carnet papier sur la <a href="/">page d'accueil</a>.</p>
+    </aside>
+  </div>
+  <footer class="pied-carnet">
+    <span>Julien Moreau | Nantes, France</span>
+    <span><a href="/">Accueil</a> | 2026-12-12</span>
+  </footer>
+</body>
+</html>
